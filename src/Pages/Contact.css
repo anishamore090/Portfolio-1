@@ -1,0 +1,44 @@
+.contact-section {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #000;
+    /* black background */
+    color: #fff;
+}
+
+.contact-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #00aaff;
+}
+
+.contact-subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #ccc;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background-color: #111;
+    /* dark input fields */
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.send-btn {
+    background-color: #00aaff;
+    color: #fff;
+    border: none;
+    padding: 15px 0;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background-color: #0077cc;
+}

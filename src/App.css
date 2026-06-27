@@ -1,0 +1,52 @@
+.home,
+.about,
+.projects,
+.contact {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #000 40%, #001f3f 100%);
+}
+
+.highlight {
+  color: #00aaff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.quote {
+  font-style: italic;
+  margin: 20px 0;
+  color: #ccc;
+}
+
+.cta-btn {
+  background-color: #00aaff;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #0077cc;
+  transform: scale(1.05);
+}
+
+.project-card {
+  background: #111;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  color: #fff;
+  border: 1px solid #00aaff;
+}
